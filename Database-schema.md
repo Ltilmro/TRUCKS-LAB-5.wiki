@@ -2,4 +2,4 @@
 
 [Create Database script](https://github.com/Ltilmro/TRUCKS-LAB-5/blob/main/db/auto_park_create_v0.2.sql) 
 
-[Queries](https://github.com/Ltilmro/TRUCKS-LAB-5/blob/main/db/SQL_scripts.sql)
+[Queries](https://github.com/Ltilmro/TRUCKS-LAB-5/blob/main/db/SQL_script_v0.2.sql)
